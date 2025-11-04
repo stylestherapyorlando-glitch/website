@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Styles Therapy</title>
+    <link href="https://stylestherapyorlando-glitch.github.io/website/feed.xml" rel="self" />
+    <link href="https://stylestherapyorlando-glitch.github.io/website" />
+    <updated>1969-12-31T19:00:00-05:00</updated>
+    <author>
+        <name>Marie Styles</name>
+    </author>
+    <id>https://stylestherapyorlando-glitch.github.io/website</id>
+
+</feed>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://stylestherapyorlando-glitch.github.io/website/sitemap.xml
